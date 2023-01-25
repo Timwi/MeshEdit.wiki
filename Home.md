@@ -26,9 +26,9 @@
 
 ## Faces
 
-* **H** — Set selected faces as “locked” (won’t respond to selection)
-* **Shift+H** — Set selected faces as “unlocked”
-* **H** — Toggle each selected face’s “locked/unlocked” state
+* **H** (while vertex/-ices selected) — Set associated faces as “locked” (won’t respond to selection)
+* **Shift+H** (while vertex/-ices selected) — Set associated faces as “unlocked”
+* **H** (while face(s) selected) — Toggle each selected face’s “locked/unlocked” state
 * **Ctrl+C** — Copy to clipboard (note: can be text-edited)
 * **Ctrl+V** — Paste from clipboard
 * **R** — Reverse order of vertices in selected faces
